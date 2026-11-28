@@ -161394,3 +161394,29 @@
 {"ts": 1795907642.3879642, "type": "SKIP", "arm": "m1_pass", "mint": "85vxxF2uaDjqHAWBkyBVgosZLTdybic2tWLkiP1Dpump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1795907662.5831654, "type": "SKIP", "arm": "m1_pass", "mint": "46LHJH28BWKZUtsH66iDajeZ9Mmwaa2gppyb2dHRpump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1795907668.5614865, "type": "SKIP", "arm": "m1_pass", "mint": "2SmtM6TwiUnxvxFMYZ41av3QKwEKaBaDRf2UnH8vpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907714.4913785, "type": "SKIP", "arm": "m1_pass", "mint": "9xxz7SmX2fixHpKcDW5eUHnfiMC6nZ9iNJrp7yrSpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907725.4860172, "type": "SKIP", "arm": "m1_pass", "mint": "4DneHuML3f3Hnn1U2oeqZ5pBkKZw4swbVQgSm4kapump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907731.6999104, "type": "SKIP", "arm": "m1_pass", "mint": "JCLAmUr2vWo6WKmujN69mfM48krjketohNA1Cosgpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907753.9887278, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 623.2, "error": "ConnectionClosedError", "http": null}
+{"ts": 1795907756.217401, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.2, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795907758.3410895, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795907762.4802132, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795907763.4787936, "type": "SKIP", "arm": "m1_pass", "mint": "9V2ATFWMDuaC8nsCWS6rSdACLWErBHZZuPhww9Dcpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907765.7723453, "type": "SKIP", "arm": "m1_pass", "mint": "4oG97Nkm2bEakv7ptorukCumHwa9MQQvVbV9NMZnpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907769.8826597, "type": "SKIP", "arm": "m1_random", "mint": "4eLzt3ZyBKbfKaBoSFk7HaFN3fbAHmLkyCUCbqxmpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907770.615157, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795907774.6647644, "type": "SKIP", "arm": "m1_pass", "mint": "5LhUENU6VtrxwyvZ5pv8nYo4J2aQfEF9b8GMprQopump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907795.014002, "type": "SKIP", "arm": "m1_pass", "mint": "QGzD2Y1WXCL3Sc1oQVu99YDgSvGc9h9mpvBrh97pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907829.0110989, "type": "SKIP", "arm": "m1_pass", "mint": "DU7HNW2sUvatbSYvZH18ctmZyfgvDNPXwwgJ7z4npump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907837.3623967, "type": "SKIP", "arm": "m1_pass", "mint": "BojpquVwthUZKkkEZNTx2oqxrVXNaU9Gew8i7pTCpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907877.1265185, "type": "GAP", "source": "pumpportal", "error": "ConnectionClosedError", "http": null}
+{"ts": 1795907877.2539046, "type": "SKIP", "arm": "m1_pass", "mint": "ABDZycEHiHbFfzbTpGEbqtKDvr2PMPEpMYRPyEhTpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907882.7786722, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1795907885.6419847, "type": "SKIP", "arm": "m1_pass", "mint": "9N6tJouMnNipFVMRL63QjyQdCLRbeDG8c5UAWzBkpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907894.8931408, "type": "SKIP", "arm": "m1_pass", "mint": "9TyDQNxvNuJMddcnjTpAvfARtHAaMZomXuYRiitfpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907901.5347369, "type": "SKIP", "arm": "m1_pass", "mint": "G7XxtfckXJk9m1ojKUveWQawKJkLimGNwmV7Qgaepump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907908.2642565, "type": "SKIP", "arm": "m1_pass", "mint": "CF3fLj6Fzw7yau7xBCqR2DYqoB3RohHHnAnPmj5rpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907910.6393306, "type": "SKIP", "arm": "m1_pass", "mint": "CxCBSf1QFrDSvjcJXYn2kv7JpHwbMsB8rSi36XGtpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907911.4645844, "type": "SKIP", "arm": "m1_pass", "mint": "6qqJL8kXpkcwnkvCw5Q88HkmPzv5icaVaiXrVEvVpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907958.2542484, "type": "SKIP", "arm": "m1_random", "mint": "Ajfpi4zvZMHEapEvPtGVM6oNic3nnPXSZ5yBR7D2pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795907985.7846293, "type": "SKIP", "arm": "m1_pass", "mint": "DgBGcd7USweNjuCzFsbjUyosiGaNSdVM2usoGyLKpump", "why": "max_open/cash/circuit_breaker"}

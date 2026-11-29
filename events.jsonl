@@ -161822,3 +161822,14 @@
 {"ts": 1795918931.411264, "type": "SKIP", "arm": "m1_pass", "mint": "5dJKuo998vs3pTwETn87b1goAQw8JFKgC1fFdrbEpump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1795918937.4746466, "type": "SKIP", "arm": "m1_pass", "mint": "CMA7rFXfDuyn37uKEZ9R7KXBCiAQ3SQGv5UsC5ipump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1795918941.6393726, "type": "SKIP", "arm": "m1_pass", "mint": "DoRKUJguGNeuPHkYy3HUzF7bovqvbu36cA38iRwYpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795919019.6477034, "type": "SKIP", "arm": "m1_pass", "mint": "i7HEYMK1qCcMaNd9ijGJCHVRJCEeGVTR5ucaAWppump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795919049.8970928, "type": "SKIP", "arm": "m1_pass", "mint": "CkDEQvVy7sHSsi8TUzM7rBac9CPVQTBPR8oqMBAEpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795919063.004201, "type": "SKIP", "arm": "m1_pass", "mint": "AJpYbNsZJbT8W97cFPdSEQzox6CDPgbCWy42Hreqpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795919073.2380347, "type": "SKIP", "arm": "m1_pass", "mint": "D6SPoJwExCArdcZXCxrJMtM4L45L2bfARXZrYBwEpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795919094.3899343, "type": "SKIP", "arm": "m1_pass", "mint": "FnJXSKTyi22Jcureqis9ZvK3csizRT363Lsmnw8Gpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795919221.8410537, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 383.7, "error": "ConnectionClosedError", "http": null}
+{"ts": 1795919239.370675, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 757.7, "error": "ConnectionClosedError", "http": null}
+{"ts": 1795919241.5287118, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.2, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795919243.7255259, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.2, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795919247.84423, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795919256.0675943, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.2, "error": "InvalidStatusCode", "http": 413}

@@ -1,15 +1,15 @@
-# Paper bot check-in (2026-11-29 00:28 UTC)
+# Paper bot check-in (2026-11-29 00:33 UTC)
 
 > PAPER ONLY. Fills = live Jupiter quotes (worse of two, 2 s apart) + measured costs (COST_FACTORS.md).
 
 | Arm | Buys filled / failed / no route | Closed | Win rate | Avg win | Avg loss | **Expectancy / trade** | Total P&L (SOL) | Equity now (all top-ups so far) | Max drawdown (SOL, top-ups removed) | Open | Stuck |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `m1_pass` | 1144 / 193 / 21 | 1139 | 23% | +0.2827 | -0.2120 | **-0.0961** | -109.4104 | 7.591 (top-ups 97.55) | -111.181 | 5 | 0 |
-| `m1_random` | 1110 / 124 / 118 | 1109 | 24% | +0.2568 | -0.2108 | **-0.0986** | -109.3833 | 6.558 (top-ups 96.30) | -109.894 | 1 | 0 |
+| `m1_pass` | 1149 / 193 / 21 | 1147 | 23% | +0.2827 | -0.2114 | **-0.0964** | -110.5472 | 6.854 (top-ups 97.55) | -111.181 | 3 | 0 |
+| `m1_random` | 1112 / 124 / 118 | 1112 | 24% | +0.2568 | -0.2108 | **-0.0989** | -109.9951 | 5.998 (top-ups 96.30) | -110.454 | 0 | 0 |
 
-- Exit reasons: {'take_profit': 549, 'stop_loss': 1453, 'no_volume_15m': 245, 'max_hold_60m': 1}
-- Sells priced by the verified curve formula because Jupiter had no route: 994
-- Delay sensitivity (sells only): SOL gained if sells had filled at the first quote instead of the worse one: m1_pass +3.333, m1_random +7.087
+- Exit reasons: {'take_profit': 550, 'stop_loss': 1458, 'no_volume_15m': 250, 'max_hold_60m': 1}
+- Sells priced by the verified curve formula because Jupiter had no route: 1001
+- Delay sensitivity (sells only): SOL gained if sells had filled at the first quote instead of the worse one: m1_pass +3.341, m1_random +7.087
 - Circuit breakers fired: 106
 - Stream gaps logged: 120483
 
@@ -21,12 +21,12 @@ The test is `m1_pass` vs `m1_random` (same entry moment, checks vs no checks). S
 
 | Arm | Buys filled / failed / no route | Closed | Win rate | Avg win | Avg loss | **Expectancy / trade** | Total P&L (SOL) | Equity now (all top-ups so far) | Max drawdown (SOL, top-ups removed) | Open | Stuck |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `m1_pass` | 162 / 21 / 0 | 157 | 26% | +0.3254 | -0.1938 | **-0.0582** | -9.1387 | 7.591 (top-ups 97.55) | -12.003 | 5 | 0 |
-| `m1_random` | 112 / 14 / 3 | 111 | 20% | +0.2958 | -0.1887 | **-0.0927** | -10.2895 | 6.558 (top-ups 96.30) | -10.370 | 0 | 0 |
+| `m1_pass` | 168 / 21 / 0 | 165 | 25% | +0.3254 | -0.1904 | **-0.0623** | -10.2756 | 6.854 (top-ups 97.55) | -12.003 | 2 | 0 |
+| `m1_random` | 114 / 14 / 3 | 114 | 19% | +0.2958 | -0.1892 | **-0.0956** | -10.9014 | 5.998 (top-ups 96.30) | -10.930 | 0 | 0 |
 
-- Exit reasons: {'stop_loss': 163, 'take_profit': 61, 'no_volume_15m': 44}
-- Sells priced by the verified curve formula because Jupiter had no route: 154
-- Delay sensitivity (sells only): SOL gained if sells had filled at the first quote instead of the worse one: m1_pass +0.447, m1_random +0.461
+- Exit reasons: {'stop_loss': 168, 'take_profit': 62, 'no_volume_15m': 49}
+- Sells priced by the verified curve formula because Jupiter had no route: 161
+- Delay sensitivity (sells only): SOL gained if sells had filled at the first quote instead of the worse one: m1_pass +0.455, m1_random +0.461
 - Circuit breakers fired: 10
 - Stream gaps logged: 16519
 

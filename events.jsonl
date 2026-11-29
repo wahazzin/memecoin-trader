@@ -161951,3 +161951,15 @@
 {"ts": 1795922667.4965985, "type": "SKIP", "arm": "m1_random", "mint": "AiA4VSiLEGM4sfJNN8Ykndh9NRb9CkDs26CqkxQpump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1795922673.7347102, "type": "SKIP", "arm": "m1_pass", "mint": "3jbUbxAgLTC8zD8E4qFDBpfCafaG4ZrZoeqzbfTdpump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1795922742.4303079, "type": "SKIP", "arm": "m1_pass", "mint": "5HLTP9B5UxmPWswPn1CnzrKd8NqR3tx5FpEdUGMwpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795922798.9943502, "type": "SKIP", "arm": "m1_pass", "mint": "8uDudgEiU3TQhDnyxFFWmEMtYpoKDJ4433opE9qvpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795922814.248804, "type": "SKIP", "arm": "m1_pass", "mint": "7DBWxMeC9HfmWAKf6ip9ZWBZVzXEzU53NPALwWYepump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795922826.675653, "type": "SKIP", "arm": "m1_pass", "mint": "2zZAXRUYbj2ySbnjvtPgrJfVa7uRhozqdy9aCeZwpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795922828.957366, "type": "SKIP", "arm": "m1_random", "mint": "HHFL9r7jCwb1d55fLM3FTMiPZoNn8tcYBWcTDoaMpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795922856.8129134, "type": "SKIP", "arm": "m1_pass", "mint": "J3qoauMWhBRVigPbTjYrQ6FDzZgWS1YE9kVYGzNBpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795922939.9960551, "type": "SKIP", "arm": "m1_pass", "mint": "C9cVhn68N1Zhvuby4Xt8ddaE1TZhiMY32aDyLBzSpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1795922994.0242696, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 1977.0, "error": "ConnectionClosedError", "http": null}
+{"ts": 1795922996.175481, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.2, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795922998.3391988, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.2, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795923002.470617, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795923010.5999708, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795923099.7367606, "type": "SKIP", "arm": "m1_pass", "mint": "Ao8d4PmQBMFVdFHStWTuRbyw58exgomMEeQPwEQMpump", "why": "max_open/cash/circuit_breaker"}

@@ -1,14 +1,5 @@
 {
  "m1_pass": {
-  "6F2YhdR4Es9RcptNutts2p9Ek4CMdjZD2UuQtj3Epump": {
-   "tokens": 5980034.357482,
-   "cost": 0.50354428,
-   "opened": 1795997503.2145422,
-   "entry_price": 8.210919995642744e-08,
-   "paid_price": 8.257931827364314e-08,
-   "curve_key": "E8JjQjnn2GG8aoSABGE8P8wmB7tWTKSB7MwCXErsGMHr",
-   "fee_frac": 0.0125
-  },
   "F52M9kc72ZYBrRAvpepkNZpQxvT8urGf9R4vxgoWpump": {
    "tokens": 5830227.29863,
    "cost": 0.50354428,
@@ -19,35 +10,5 @@
    "fee_frac": 0.0125
   }
  },
- "m1_random": {
-  "3oaimD9WP9QbeCngriUiQcJQ2xMEx4Uqxby5Emvmpump": {
-   "tokens": 5447125.231221,
-   "cost": 0.50354428,
-   "opened": 1795997485.6323857,
-   "entry_price": 9.026496206836673e-08,
-   "paid_price": 9.065830865488169e-08,
-   "curve_key": "3LkXcixbdjmPkE7XhW5jebVoEkMkBjKzBQiZQhHGshj8",
-   "fee_frac": 0.0125
-  },
-  "CxeQ94XvDNLeKHK3sw7UKD3bhTsKE3gETWPYe2tQpump": {
-   "tokens": 8122682.712486,
-   "cost": 0.50354428,
-   "opened": 1795997586.8186827,
-   "entry_price": 6.032716567990756e-08,
-   "paid_price": 6.079606676433729e-08,
-   "curve_key": "9pUkqes4hgFTWAMXYe94eyb9hbwXdge1VEqjecbnTJ6C",
-   "fee_frac": 0.0125
-  },
-  "7NeaLHcRZhxpEWo7xkuo4r7HqU189qDAPLt8Rafupump": {
-   "tokens": 7289996.652198,
-   "cost": 0.50354428,
-   "opened": 1795998227.01697,
-   "entry_price": 8.233642186201779e-08,
-   "paid_price": 6.774038234227911e-08,
-   "curve_key": "By53Hfb9mFhHmXwmTWSHdTu1QMaLoGtewiRcaMzcN3L8",
-   "fee_frac": 0.0125,
-   "stuck_since": 1795998270.4182644,
-   "last_try": 1795998270.4182646
-  }
- }
+ "m1_random": {}
 }

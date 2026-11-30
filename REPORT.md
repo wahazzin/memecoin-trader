@@ -1,17 +1,17 @@
-# Paper bot check-in (2026-11-30 05:57 UTC)
+# Paper bot check-in (2026-11-30 06:02 UTC)
 
 > PAPER ONLY. Fills = live Jupiter quotes (worse of two, 2 s apart) + measured costs (COST_FACTORS.md).
 
 | Arm | Buys filled / failed / no route | Closed | Win rate | Avg win | Avg loss | **Expectancy / trade** | Total P&L (SOL) | Equity now (all top-ups so far) | Max drawdown (SOL, top-ups removed) | Open | Stuck |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `m1_pass` | 1182 / 199 / 21 | 1182 | 23% | +0.2805 | -0.2108 | **-0.0969** | -114.5528 | 16.767 (top-ups 111.78) | -115.385 | 0 | 0 |
-| `m1_random` | 1205 / 139 / 119 | 1203 | 24% | +0.2734 | -0.2085 | **-0.0936** | -112.5514 | 17.415 (top-ups 110.33) | -113.420 | 2 | 0 |
+| `m1_random` | 1205 / 139 / 119 | 1204 | 24% | +0.2734 | -0.2084 | **-0.0936** | -112.6723 | 17.294 (top-ups 110.33) | -113.420 | 1 | 0 |
 
-- Exit reasons: {'take_profit': 582, 'stop_loss': 1533, 'no_volume_15m': 269, 'max_hold_60m': 1}
+- Exit reasons: {'take_profit': 582, 'stop_loss': 1534, 'no_volume_15m': 269, 'max_hold_60m': 1}
 - Sells priced by the verified curve formula because Jupiter had no route: 1064
 - Delay sensitivity (sells only): SOL gained if sells had filled at the first quote instead of the worse one: m1_pass +3.381, m1_random +7.299
 - Circuit breakers fired: 109
-- Stream gaps logged: 122818
+- Stream gaps logged: 122820
 
 Equity now includes paper top-ups (BOT_SPEC B1); max drawdown is computed with top-ups removed.
 Expectancy = win rate × avg win + loss rate × avg loss, per closed trade, in SOL after all costs (rule 6).
@@ -22,13 +22,13 @@ The test is `m1_pass` vs `m1_random` (same entry moment, checks vs no checks). S
 | Arm | Buys filled / failed / no route | Closed | Win rate | Avg win | Avg loss | **Expectancy / trade** | Total P&L (SOL) | Equity now (all top-ups so far) | Max drawdown (SOL, top-ups removed) | Open | Stuck |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `m1_pass` | 200 / 27 / 0 | 200 | 24% | +0.3065 | -0.1907 | **-0.0714** | -14.2811 | 16.767 (top-ups 111.78) | -16.208 | 0 | 0 |
-| `m1_random` | 207 / 29 / 4 | 205 | 21% | +0.3874 | -0.1859 | **-0.0656** | -13.4577 | 17.415 (top-ups 110.33) | -13.896 | 1 | 0 |
+| `m1_random` | 207 / 29 / 4 | 206 | 21% | +0.3874 | -0.1855 | **-0.0659** | -13.5786 | 17.294 (top-ups 110.33) | -13.896 | 1 | 0 |
 
-- Exit reasons: {'stop_loss': 243, 'take_profit': 94, 'no_volume_15m': 68}
+- Exit reasons: {'stop_loss': 244, 'take_profit': 94, 'no_volume_15m': 68}
 - Sells priced by the verified curve formula because Jupiter had no route: 224
 - Delay sensitivity (sells only): SOL gained if sells had filled at the first quote instead of the worse one: m1_pass +0.495, m1_random +0.672
 - Circuit breakers fired: 13
-- Stream gaps logged: 18854
+- Stream gaps logged: 18856
 
 Equity now includes paper top-ups (BOT_SPEC B1); max drawdown is computed with top-ups removed.
 Expectancy = win rate × avg win + loss rate × avg loss, per closed trade, in SOL after all costs (rule 6).

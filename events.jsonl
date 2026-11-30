@@ -167300,3 +167300,14 @@
 {"ts": 1796033978.6219883, "type": "SKIP", "arm": "m1_pass", "mint": "BxzQVFruLwWTFs5bM2dEEZkh6e5w7i7zpPstCXWvpump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1796033990.142342, "type": "SKIP", "arm": "m1_random", "mint": "CGdQYCmWbU1jzsJUvBdStFvDVUu8qGK82eUm7YpUpump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1796034073.178004, "type": "SKIP", "arm": "m1_random", "mint": "Fk849gGbLyjp8su6fTjNRwrQkRnwhD9x4atiHUkWpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796034172.5624342, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 231.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796034172.7547204, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 219.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796034178.093885, "type": "SKIP", "arm": "m1_pass", "mint": "xkt8NiGdXoZvrd6g4KEi6J97MgNH2N3vEEWZBvV3WN7", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796034178.0939276, "type": "SKIP", "arm": "m1_random", "mint": "xkt8NiGdXoZvrd6g4KEi6J97MgNH2N3vEEWZBvV3WN7", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796034219.5473666, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 44.8, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796034221.8590515, "type": "SKIP", "arm": "m1_pass", "mint": "3FbrZaYxQBRqtXoFG5s89Kkq8roRnJRiR25MtTRWpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796034249.8931608, "type": "SKIP", "arm": "m1_pass", "mint": "Hg9nxeAH4HAiZSaTCsbYmWUYDUTtmiFVBh42hq8Gpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796034284.0360594, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 109.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796034298.1331522, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 76.6, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796034308.7730365, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 22.7, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796034396.7873788, "type": "SKIP", "arm": "m1_pass", "mint": "Dz29jrtM93zRWy55TujDebRZV86GYZGfgn9PMKiJpump", "why": "max_open/cash/circuit_breaker"}

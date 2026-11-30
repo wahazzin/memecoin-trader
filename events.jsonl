@@ -165674,3 +165674,12 @@
 {"ts": 1795996807.146373, "type": "TOP_UP", "arm": "m1_pass", "week": "2026-W49", "added_sol": 14.230119320755072, "equity_after": 20.0}
 {"ts": 1795996852.6982512, "type": "TOP_UP", "arm": "m1_random", "week": "2026-W49", "added_sol": 14.030484071897625, "equity_after": 20.0}
 {"ts": 1795996969.1387665, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 336.3, "error": "ConnectionClosedError", "http": null}
+{"ts": 1795997088.9465542, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 1021.3, "error": "ConnectionClosedError", "http": null}
+{"ts": 1795997091.0892112, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795997093.2243927, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795997095.9814577, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 124.8, "error": "ConnectionClosedError", "http": null}
+{"ts": 1795997097.3242078, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795997098.1141078, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795997100.334181, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.2, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795997104.4753032, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795997105.4702723, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}

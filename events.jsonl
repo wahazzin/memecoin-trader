@@ -169933,3 +169933,14 @@
 {"ts": 1796062602.320081, "type": "SKIP", "arm": "m1_pass", "mint": "28LjVU8bDhor6YMEDZde6uEdd4R39AaEYvNxdjs1pump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1796062617.474322, "type": "SKIP", "arm": "m1_pass", "mint": "ExbUJkJWMWJah3CexiCchE9eAYjp4xP1Tyrb1STcpump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1796062621.327778, "type": "SKIP", "arm": "m1_pass", "mint": "8ssRLXsXVhk7uuhg2mYofGxmxwDt1r3nD4i3TnJQpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796062641.7464821, "type": "SKIP", "arm": "m1_pass", "mint": "GXfrYu1QFXNZydB5JDhuLG7gThudcjTkp9qyokcepump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796062649.5839777, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 49.7, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796062655.3103096, "type": "SKIP", "arm": "m1_random", "mint": "EEsZEjNhH7YzLSBdyTe4FrrqpNz5dLkGxPqxVou1pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796062686.8707945, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 35.3, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796062689.6734617, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 111.4, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796062698.4626741, "type": "SKIP", "arm": "m1_pass", "mint": "EyHuQCUpwk5iZU59JKKSPbyFaSwfNkciwDGt5KWCpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796062719.2057111, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 30.3, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796062722.55679, "type": "SKIP", "arm": "m1_pass", "mint": "GYZjZJ2yRqhChcn6XpNJe84ALTmUykTymoPbZrfLpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796062761.2468803, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 40.0, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796062876.9141223, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 185.2, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796062897.574061, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 134.3, "error": "ConnectionClosedError", "http": null}

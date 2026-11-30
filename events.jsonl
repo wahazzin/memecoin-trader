@@ -165683,3 +165683,5 @@
 {"ts": 1795997100.334181, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.2, "error": "InvalidStatusCode", "http": 413}
 {"ts": 1795997104.4753032, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
 {"ts": 1795997105.4702723, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1795997416.1546385, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 294.7, "error": "ConnectionClosedError", "http": null}
+{"ts": 1795997465.0352132, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 46.9, "error": "ConnectionClosedError", "http": null}

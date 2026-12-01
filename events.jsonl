@@ -174599,3 +174599,7 @@
 {"ts": 1796140323.6047745, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
 {"ts": 1796140346.3725286, "type": "SKIP", "arm": "m1_pass", "mint": "53b36j46BUvtABQd64AefWWKKCC9RuVhMj2yXEpEpump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1796140353.8087957, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796140380.019235, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 89.3, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796140384.109438, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796140414.310281, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796140446.1210785, "type": "STOP"}

@@ -174778,3 +174778,31 @@
 {"ts": 1796143254.2514017, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 36.2, "error": "ConnectionClosedError", "http": null}
 {"ts": 1796143268.3891973, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 48.5, "error": "ConnectionClosedError", "http": null}
 {"ts": 1796143271.8251355, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796143302.2108228, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796143309.373341, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 53.1, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143332.5730236, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796143362.9369864, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796143372.285166, "type": "SKIP", "arm": "m1_random", "mint": "3FzE7iT3hD7kdg1xJ6Wiyy7mwJjyFS5rUvqDnuD3pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796143377.5495234, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 107.2, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143382.8634765, "type": "SKIP", "arm": "m1_pass", "mint": "AE2PX47WJTKJrpTRVZPrreQ8udhds4ZKDjdJxshJpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796143382.8635013, "type": "SKIP", "arm": "m1_random", "mint": "AE2PX47WJTKJrpTRVZPrreQ8udhds4ZKDjdJxshJpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796143393.2985976, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796143398.593403, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 87.2, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143414.339011, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 34.8, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143423.6616268, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796143432.8945189, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 32.3, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143439.8370388, "type": "SKIP", "arm": "m1_random", "mint": "6wqCJG1SUWhhrp1JR5EH7rurULd4vWzTxBZtd1Rbpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796143454.0230553, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796143454.2649813, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 37.9, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143484.3850787, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796143489.0394638, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 32.8, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143501.7495286, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 66.9, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143514.783318, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796143526.3799736, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 22.6, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143539.8877141, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 48.8, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143545.1460392, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796143551.556347, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 23.2, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143570.7111542, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 28.8, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143575.5091612, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796143579.7067635, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 26.1, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796143605.8695328, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}

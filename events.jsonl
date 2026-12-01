@@ -172477,3 +172477,14 @@
 {"ts": 1796099637.880452, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 169.6, "error": "ConnectionClosedError", "http": null}
 {"ts": 1796099641.2099662, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 173.8, "error": "ConnectionClosedError", "http": null}
 {"ts": 1796099686.2650142, "type": "SKIP", "arm": "m1_pass", "mint": "3WU2rSCbURs7FPoFMAHykHfeJfqJEjjxkA8UBSefpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796099702.8127148, "type": "GAP", "source": "pumpportal", "error": "ConnectionClosedError", "http": null}
+{"ts": 1796099706.1006036, "type": "GAP", "source": "pumpportal", "error": "InvalidStatusCode", "http": 502}
+{"ts": 1796099729.8218794, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 89.9, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796099770.189254, "type": "SKIP", "arm": "m1_pass", "mint": "CRP3HtsYFrMt32UHeEL6NnX4gaLC4RYy3LBsrAxjpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796099790.0622468, "type": "SKIP", "arm": "m1_pass", "mint": "7MKi5KFNQuXNTe77uvrVXRTuWSmqcSzAshDP39zkpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796099837.4319289, "type": "SKIP", "arm": "m1_pass", "mint": "2dS4ZctnNbzfzUhAK1CpBYgSWGjFx2XrX5DM18ZTpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796099871.0329983, "type": "SKIP", "arm": "m1_pass", "mint": "8MtfHsDqu25JASFNH5HUaoJVQmwwiSsKaFesbMdCpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796099884.0531197, "type": "SKIP", "arm": "m1_pass", "mint": "8wBTu4dSkkQkS7wvrt65TtpBqsJJw7RTDsDjZH98pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796099909.3670835, "type": "SKIP", "arm": "m1_pass", "mint": "HyyyA2HiwEk7u4omC2pDaMnBAw5b7B3jcSDPUgt6pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796099937.1297984, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 205.3, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796099942.049309, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 298.8, "error": "ConnectionClosedError", "http": null}

@@ -173226,3 +173226,14 @@
 {"ts": 1796117307.0935035, "type": "SKIP", "arm": "m1_pass", "mint": "ED6ypfHqK7TuRAVe5PvnFH8t21uM3ZvMpCaKavSWpump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1796117352.7092557, "type": "SKIP", "arm": "m1_pass", "mint": "3pmBJHhdryJLJZr6qog1u4X9aVKJCyMgEZ36G8Papump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1796117369.997424, "type": "SKIP", "arm": "m1_pass", "mint": "3mdhSawQzx1WSdKujqnrRajjbGwfiLtGEhdiB6D6pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796117416.2643023, "type": "SKIP", "arm": "m1_pass", "mint": "FrQdGnHUyNHiw4niFLq5MmVbifGMH6LYNv2MDg68pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796117544.8764734, "type": "SKIP", "arm": "m1_pass", "mint": "GPGAqwP56TWQpXULqiFrhLKV3kynP82wHRsEUpAfpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796117568.7232845, "type": "SKIP", "arm": "m1_random", "mint": "2fffTwHc7aAnc8aEJMZqZPr4AqzU4UFzZzh3XouXpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796117591.6693957, "type": "SKIP", "arm": "m1_pass", "mint": "7Akmq8BXBPGcaDpHbTxyrPBpBTEWA4qHzCzw9CDzpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796117629.8300796, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 1091.1, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796117631.8838983, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1796117633.9441073, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1796117637.9960005, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1796117646.0527184, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1796117662.103831, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1796117683.1351104, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 1144.7, "error": "ConnectionClosedError", "http": null}

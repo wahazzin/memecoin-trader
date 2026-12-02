@@ -177575,3 +177575,15 @@
 {"ts": 1796176915.260084, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
 {"ts": 1796176917.419353, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.2, "error": "InvalidStatusCode", "http": 413}
 {"ts": 1796176967.274095, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 45.9, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796176981.1227105, "type": "SKIP", "arm": "m1_pass", "mint": "H8WLmor85THn5xGiyU5JpU9m6kszsvVEHLQtjXMWpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796176995.5772955, "type": "SKIP", "arm": "m1_pass", "mint": "W7t8W9FgyrETgPgvS23sR6EMSnWsDAgGNW3APNRpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796177014.67043, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 128.6, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796177040.5454354, "type": "SKIP", "arm": "m1_pass", "mint": "AaS4mfpfR7pbLhPbLKnfaCemrygt6JTJRzcfaw1fpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796177133.0354571, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 163.8, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796177135.1728046, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 118.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796177176.6158245, "type": "SKIP", "arm": "m1_pass", "mint": "GWiuQqUcnNSzidMYBsPS9tWXgfa3HcVqL6n6LrgGpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796177209.7798033, "type": "SKIP", "arm": "m1_pass", "mint": "8FmTsbQuXZVVvsvT8Art8XnyyzG1WFGPQQRpos9Apump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796177222.5660567, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 87.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796177222.6479614, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 85.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796177244.8982794, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 20.2, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796177245.1227624, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 20.6, "error": "ConnectionClosedError", "http": null}

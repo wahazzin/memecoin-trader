@@ -177785,3 +177785,14 @@
 {"ts": 1796182989.8094869, "type": "SKIP", "arm": "m1_pass", "mint": "EJgyhByzVNsAyURkigzMnB2x6gbZbQrzQuT1av9opump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1796182989.8095396, "type": "SKIP", "arm": "m1_random", "mint": "EJgyhByzVNsAyURkigzMnB2x6gbZbQrzQuT1av9opump", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1796183007.600236, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 65.6, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796183063.398272, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 318.7, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796183066.918852, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 57.3, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796183118.9930503, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 50.1, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796183153.893592, "type": "SKIP", "arm": "m1_pass", "mint": "FAfGYL9QDBzW6kJQZzeTH3mynNW6J6Bc1L6H6BMspump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796183156.752244, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 91.4, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796183159.8425603, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 38.8, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796183215.2677586, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 56.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796183215.3687007, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 53.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796183304.8501506, "type": "SKIP", "arm": "m1_pass", "mint": "HPNi9XeogYhdAw8Zf7XNqxkXe3zBhkEzBGgxUa28pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796183319.3340566, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 102.1, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796183349.8500583, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 132.5, "error": "ConnectionClosedError", "http": null}

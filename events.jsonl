@@ -183195,3 +183195,14 @@
 {"ts": 1796314036.8823586, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
 {"ts": 1796314052.6739488, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
 {"ts": 1796314052.9778259, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1796314123.7733612, "type": "SKIP", "arm": "m1_pass", "mint": "J7DNfWWbPd5m1jBRx5VDapdS5esxBxW9zpzxi4A3pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796314123.773416, "type": "SKIP", "arm": "m1_random", "mint": "J7DNfWWbPd5m1jBRx5VDapdS5esxBxW9zpzxi4A3pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796314146.733248, "type": "SKIP", "arm": "m1_pass", "mint": "CUdSZcgDR7aaJZ9r6y3SaULpkjDbEJfCvrEd7F2Bpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796314215.8902605, "type": "SKIP", "arm": "m1_pass", "mint": "9mrb79FDUNj2D3DciL6Kbp2xPhYk9WwEG7esM9e7pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796314251.081891, "type": "SKIP", "arm": "m1_pass", "mint": "fqYS2mozRp3e2mMjWTvtHLTcnzCr6BQEnLGHjatpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796314339.2209852, "type": "SKIP", "arm": "m1_pass", "mint": "5J8mPetPHr7J93kTMG16zupk9rj5UV5Gm4Z8dGVDpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796314352.353931, "type": "SKIP", "arm": "m1_pass", "mint": "J7ShkL57641MDQ3fCouVLQTwqQh92hVPBz7wV5Frpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796314352.3539913, "type": "SKIP", "arm": "m1_random", "mint": "J7ShkL57641MDQ3fCouVLQTwqQh92hVPBz7wV5Frpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796314355.791817, "type": "SKIP", "arm": "m1_pass", "mint": "92hQdPRooRuXkjNYoEcwP6aw176EnDQUwAfoAPmpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1796314363.5151494, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 280.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796314372.713411, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 290.0, "error": "ConnectionClosedError", "http": null}

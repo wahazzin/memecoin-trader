@@ -1,11 +1,11 @@
-# Paper bot check-in (2026-12-04 01:00 UTC)
+# Paper bot check-in (2026-12-04 01:05 UTC)
 
 > PAPER ONLY. Fills = live Jupiter quotes (worse of two, 2 s apart) + measured costs (COST_FACTORS.md).
 
 | Arm | Buys filled / failed / no route | Closed | Win rate | Avg win | Avg loss | **Expectancy / trade** | Total P&L (SOL) | Equity now (all top-ups so far) | Max drawdown (SOL, top-ups removed) | Open | Stuck |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `m1_pass` | 1311 / 219 / 21 | 1311 | 23% | +0.2885 | -0.2067 | **-0.0937** | -122.8765 | 8.400 (top-ups 111.78) | -123.753 | 0 | 0 |
-| `m1_random` | 1322 / 149 / 125 | 1322 | 24% | +0.2872 | -0.2085 | **-0.0908** | -120.0281 | 10.182 (top-ups 110.33) | -121.526 | 0 | 0 |
+| `m1_random` | 1323 / 150 / 125 | 1322 | 24% | +0.2872 | -0.2085 | **-0.0908** | -120.0281 | 9.931 (top-ups 110.33) | -121.526 | 1 | 0 |
 
 - Exit reasons: {'take_profit': 623, 'stop_loss': 1683, 'no_volume_15m': 326, 'max_hold_60m': 1}
 - Sells priced by the verified curve formula because Jupiter had no route: 1234
@@ -22,7 +22,7 @@ The test is `m1_pass` vs `m1_random` (same entry moment, checks vs no checks). S
 | Arm | Buys filled / failed / no route | Closed | Win rate | Avg win | Avg loss | **Expectancy / trade** | Total P&L (SOL) | Equity now (all top-ups so far) | Max drawdown (SOL, top-ups removed) | Open | Stuck |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `m1_pass` | 329 / 47 / 0 | 329 | 22% | +0.3302 | -0.1825 | **-0.0687** | -22.6048 | 8.400 (top-ups 111.78) | -24.575 | 0 | 0 |
-| `m1_random` | 324 / 39 / 10 | 324 | 22% | +0.4053 | -0.1941 | **-0.0646** | -20.9344 | 10.182 (top-ups 110.33) | -22.002 | 0 | 0 |
+| `m1_random` | 325 / 40 / 10 | 324 | 22% | +0.4053 | -0.1941 | **-0.0646** | -20.9344 | 9.931 (top-ups 110.33) | -22.002 | 1 | 0 |
 
 - Exit reasons: {'stop_loss': 393, 'take_profit': 135, 'no_volume_15m': 125}
 - Sells priced by the verified curve formula because Jupiter had no route: 394

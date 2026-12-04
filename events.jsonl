@@ -184975,3 +184975,11 @@
 {"ts": 1796342511.6466494, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.0, "error": "InvalidStatusCode", "http": 429}
 {"ts": 1796342513.723046, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.1, "error": "InvalidStatusCode", "http": 429}
 {"ts": 1796342517.763632, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 0.0, "error": "InvalidStatusCode", "http": 429}
+{"ts": 1796342821.1835036, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 295.4, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796342846.547971, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 842.7, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796342848.593729, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.0, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1796342850.6385195, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.0, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1796342854.682485, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 0.0, "error": "InvalidStatusCode", "http": 413}
+{"ts": 1796342914.1102045, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 51.4, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796342919.852117, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 96.7, "error": "ConnectionClosedError", "http": null}
+{"ts": 1796343020.851758, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 99.0, "error": "ConnectionClosedError", "http": null}

@@ -1,4 +1,4 @@
-# Paper bot check-in (2026-12-06 01:08 UTC)
+# Paper bot check-in (2026-12-06 01:13 UTC)
 
 > PAPER ONLY. Fills = live Jupiter quotes (worse of two, 2 s apart) + measured costs (COST_FACTORS.md).
 
@@ -10,7 +10,7 @@
 - Exit reasons: {'take_profit': 628, 'stop_loss': 1721, 'no_volume_15m': 337, 'max_hold_60m': 1}
 - Sells priced by the verified curve formula because Jupiter had no route: 1266
 - Delay sensitivity (sells only): SOL gained if sells had filled at the first quote instead of the worse one: m1_pass +3.590, m1_random +8.002
-- Circuit breakers fired: 121
+- Circuit breakers fired: 122
 - Stream gaps logged: 132506
 
 Equity now includes paper top-ups (BOT_SPEC B1); max drawdown is computed with top-ups removed.
@@ -27,7 +27,7 @@ The test is `m1_pass` vs `m1_random` (same entry moment, checks vs no checks). S
 - Exit reasons: {'stop_loss': 431, 'take_profit': 140, 'no_volume_15m': 136}
 - Sells priced by the verified curve formula because Jupiter had no route: 426
 - Delay sensitivity (sells only): SOL gained if sells had filled at the first quote instead of the worse one: m1_pass +0.704, m1_random +1.376
-- Circuit breakers fired: 25
+- Circuit breakers fired: 26
 - Stream gaps logged: 28542
 
 Equity now includes paper top-ups (BOT_SPEC B1); max drawdown is computed with top-ups removed.

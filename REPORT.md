@@ -1,4 +1,4 @@
-# Paper bot check-in (2026-12-06 03:20 UTC)
+# Paper bot check-in (2026-12-06 03:26 UTC)
 
 > PAPER ONLY. Fills = live Jupiter quotes (worse of two, 2 s apart) + measured costs (COST_FACTORS.md).
 

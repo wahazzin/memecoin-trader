@@ -141,8 +141,8 @@ def checks():
         gb = total / 1e9
         if gb > 15:
             out.append(("storage", f"Memecoin recorder data is at {gb:.1f} GB (warning level 15 GB, ~250 MB/day). "
-                                   "Nothing to do yet: old data is only compacted AFTER the M1/M2/W1 tests have run on it "
-                                   "(storage plan in RESEARCH_LOG.md). Reminder repeats weekly."))
+                                   "The M1/M2/W1 tests already ran on it (2026-11-23), so compacting is now due "
+                                   "(storage plan in RESEARCH_LOG.md 2026-10-08): ask Claude to run it. Reminder repeats weekly."))
     except Exception as e:
         out.append(("storage", f"Couldn't measure recorder storage ({type(e).__name__})."))
     # the crypto AI trader has its own health check posting to its own channel (crypto-ai-trader/health.yml)

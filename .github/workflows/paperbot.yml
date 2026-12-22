@@ -51,6 +51,7 @@ jobs:
                      if [ "$(date -u +%u)" = "1" ] && [ ! -f "../state/weekly/$wk.md" ]; then
                        python -m memebot.report --state ../state --days 7 >/dev/null 2>&1 && cp ../state/REPORT.md "../state/weekly/$wk.md" || true
                      fi
+                     python -m memebot.rotate --state ../state || python -m memebot.notify "Memecoin paper bot: a state file is over 95 MB, saves will fail. Paper only."
                      python -m memebot.report --state ../state >/dev/null 2>&1 || true
                      cd ../state && git add -A && { git diff --cached --quiet || { git commit -q -m "paper state $(date -u +%Y-%m-%dT%H:%MZ)" && git push -q origin HEAD:paper-state; }; } ) || echo "save failed, retry next round"; }
           ( cd code && python -m memebot.bot --state ../state --minutes 325 ) &

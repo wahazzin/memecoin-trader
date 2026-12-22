@@ -102,6 +102,18 @@ def checks():
     except Exception as e:
         out.append(("recorder_content", f"Couldn't check recorder file sizes ({type(e).__name__})."))
     try:
+        # 2026-12-22: funding.jsonl passed GitHub's 100 MB file limit and every save was refused for 16 days.
+        # memebot/rotate.py now archives big logs; this check catches anything that still grows past 80 MB.
+        tree = requests.get(f"{API}/repos/wahazzin/memecoin-trader/git/trees/paper-state", headers=H,
+                            params={"recursive": 1}, timeout=30).json().get("tree", [])
+        big = [(t["path"], t["size"]) for t in tree if t.get("type") == "blob" and t.get("size", 0) > 80e6]
+        if big:
+            out.append(("state_size", "Memecoin paper-state file(s) near GitHub's 100 MB limit: "
+                                      + ", ".join(f"{p} {sz / 1e6:.0f} MB" for p, sz in big)
+                                      + ". Saves fail above 100 MB. Paper only."))
+    except Exception as e:
+        out.append(("state_size", f"Couldn't check paper-state file sizes ({type(e).__name__})."))
+    try:
         # silent-failure check: the bot judges ~5 coins/minute. If pump.fun changes its program and our decoder
         # stops understanding trades, everything keeps "running" but no coin is ever judged.
         url = "https://raw.githubusercontent.com/wahazzin/memecoin-trader/paper-state/signals.jsonl"

@@ -7,7 +7,9 @@ import time
 
 
 def read(path):
-    return [json.loads(l) for l in open(path)] if os.path.exists(path) else []
+    """All records of a state log, including rotated archives (memebot/rotate.py)."""
+    from memebot.rotate import read_all
+    return list(read_all(os.path.dirname(path) or ".", os.path.basename(path)))
 
 
 def max_drawdown_sol(values):

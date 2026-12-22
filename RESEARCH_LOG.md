@@ -280,3 +280,19 @@ Why the fallback was never used (0 Helius calls every week while ~7% of public-R
 saved as `HELIOS_API_KEY` (typo); the code reads `HELIUS_API_KEY`. Yassin added `HELIUS_API_KEY` today. The paper bot
 picks it up at its next run (secrets are read when a run starts); `rpc.helius_ok` in equity.jsonl should go above 0.
 Budget: fallback only on failed public calls (~4.5k/week) vs 1M free credits/month.
+
+## 2026-12-22: paper bot results lost 2026-12-06 → 12-22 (state file over GitHub's 100 MB limit) — fixed
+
+**What happened:** `funding.jsonl` (top-holder funding data for the future M1b test) reached 100.01 MB on
+2026-12-06 04:19 UTC. GitHub refuses files over 100 MB, so every save of the paper-state branch was rejected.
+The bot kept running, but each 5-hour run restarted from the 2026-12-06 state, so ~16 days of paper trades
+were never kept. They can't be recovered. The health check did alert (paper state not saved), but nobody acted
+on it, and the weekly review had stopped (see below).
+
+**Fix:** `memebot/rotate.py`: before every save, any log over 40 MB is gzipped into `archive/<name>/` and
+emptied (nothing deleted). The report reads the archives too, so totals since the start are kept. If a file is
+still over 95 MB the bot posts to Discord. The hourly health check now also warns when any paper-state file
+passes 80 MB. Test added (`tests/test_rotate.py`).
+
+**Also found today:** the weekly review scheduled task has failed since 2026-11-30 because it can't attach the
+crypto-ai-trader repo (GitHub blocked it on 2026-11-26), and it was suspended. No weekly reviews since W48.

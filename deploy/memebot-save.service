@@ -1,0 +1,8 @@
+[Unit]
+Description=save memecoin paper state to GitHub (paper-state branch)
+
+[Service]
+Type=oneshot
+User=__USER__
+EnvironmentFile=/etc/memebot.env
+ExecStart=/opt/memebot/code/deploy/save_state.sh

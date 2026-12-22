@@ -1,0 +1,6 @@
+[Unit]
+Description=pull new memecoin-trader code from GitHub main; restart bots only if it changed
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash -c 'cd /opt/memebot/code && old=$(git rev-parse HEAD) && sudo -u __USER__ git pull -q && new=$(git rev-parse HEAD) && if [ "$old" != "$new" ]; then sudo -u __USER__ /opt/memebot/venv/bin/pip install -q -r requirements.txt; systemctl restart memebot-paperbot memebot-recorder; fi'

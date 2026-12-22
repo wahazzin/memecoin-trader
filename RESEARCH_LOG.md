@@ -296,3 +296,13 @@ passes 80 MB. Test added (`tests/test_rotate.py`).
 
 **Also found today:** the weekly review scheduled task has failed since 2026-11-30 because it can't attach the
 crypto-ai-trader repo (GitHub blocked it on 2026-11-26), and it was suspended. No weekly reviews since W48.
+
+## 2026-12-23: moving the 24/7 recorder + paper bot off GitHub Actions (owner chose option B)
+
+GitHub's support page confirmed the likely reason crypto-ai-trader was disabled: "using GitHub Actions as a
+continuously running service", i.e. self-restarting 24/7 workflows. This repo did the same (recorder + paper bot)
+and also stores 42.8 GB of recorder data in Releases. Owner chose to keep the bot running but move it: free Oracle
+Cloud VM, set up by `deploy/setup.sh` (systemd services, 5-min save to `paper-state`, 30-min code updates,
+`status/host.json` heartbeat; health check reads it). No rule, arm, threshold or cost changed: same code, same
+fills, same state. After the server runs, `recorder.yml`/`paperbot.yml` get disabled; then the Release data gets
+compacted per the 2026-10-08 storage plan (tests that used it ran on 2026-11-23).

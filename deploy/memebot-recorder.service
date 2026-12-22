@@ -1,0 +1,16 @@
+[Unit]
+Description=pump.fun market recorder (read-only)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=__USER__
+WorkingDirectory=/opt/memebot/code
+EnvironmentFile=/etc/memebot.env
+ExecStart=/opt/memebot/venv/bin/python -m memebot.recorder --minutes 1440 --out /opt/memebot/data
+Restart=always
+RestartSec=10
+Nice=5
+
+[Install]
+WantedBy=multi-user.target

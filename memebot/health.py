@@ -75,6 +75,16 @@ def running(repo, wf):
     return js.get("total_count", 0)
 
 
+def host_info():
+    """status/host.json on paper-state, written by the server (memebot/hostinfo.py); None while bots run on Actions."""
+    try:
+        r = requests.get(f"{API}/repos/wahazzin/memecoin-trader/contents/status/host.json", headers={**H, "Accept":
+                         "application/vnd.github.raw+json"}, params={"ref": "paper-state"}, timeout=30)
+        return r.json() if r.status_code == 200 else None
+    except Exception:
+        return None
+
+
 def checks():
     out = []
     try:
@@ -85,22 +95,36 @@ def checks():
             out.append(("paperbot", f"Memecoin paper bot hasn't saved for {age / 60:.0f} min (expected every 5 min)."))
     except Exception as e:
         out.append(("paperbot", f"Couldn't read the paper bot state ({type(e).__name__})."))
-    try:
-        age = newest_release_asset_age("wahazzin/memecoin-trader")
+    host = host_info()
+    if host is not None:
+        # since 2026-12-23 the recorder runs on our own server and keeps its data there; it reports via host.json
+        age = time.time() - host.get("newest_file_ts", 0)
         if age > 2.5 * 3600:
-            out.append(("recorder", f"Memecoin recorder hasn't uploaded data for {age / 3600:.1f} h (expected hourly)."))
-    except Exception as e:
-        out.append(("recorder", f"Couldn't read recorder uploads ({type(e).__name__})."))
-    try:
-        # content check (added 2026-11-23): on 2026-11-20 10:37-16:00 UTC PumpPortal (then the only source of new
-        # coins) was down; the recorder kept uploading every hour, but the files held candles only, no new coins and
-        # no trades. Upload-age alone can't see that. Alert when the 3 newest hourly files are all < 25% of the
-        # median size of the 48 before them.
-        msg = small_uploads(recent_asset_sizes("wahazzin/memecoin-trader"))
+            out.append(("recorder", f"Memecoin recorder (server) hasn't written data for {age / 3600:.1f} h."))
+        msg = small_uploads(host.get("recent_hour_bytes", []))
         if msg:
-            out.append(("recorder_content", msg))
-    except Exception as e:
-        out.append(("recorder_content", f"Couldn't check recorder file sizes ({type(e).__name__})."))
+            out.append(("recorder_content", msg.replace("uploading almost empty files", "writing almost empty hours")))
+        free, total = host.get("disk_free_bytes", 0), host.get("disk_total_bytes", 1)
+        if free < 0.15 * total:
+            out.append(("disk", f"Memecoin server disk is {100 - 100 * free / total:.0f}% full "
+                                f"({free / 1e9:.0f} GB free). Recorder stops when it's full: ask Claude to compact old data."))
+    else:                                   # bots still on GitHub Actions: recorder data in Releases
+        try:
+            age = newest_release_asset_age("wahazzin/memecoin-trader")
+            if age > 2.5 * 3600:
+                out.append(("recorder", f"Memecoin recorder hasn't uploaded data for {age / 3600:.1f} h (expected hourly)."))
+        except Exception as e:
+            out.append(("recorder", f"Couldn't read recorder uploads ({type(e).__name__})."))
+        try:
+            # content check (added 2026-11-23): on 2026-11-20 10:37-16:00 UTC PumpPortal (then the only source of new
+            # coins) was down; the recorder kept uploading every hour, but the files held candles only, no new coins and
+            # no trades. Upload-age alone can't see that. Alert when the 3 newest hourly files are all < 25% of the
+            # median size of the 48 before them.
+            msg = small_uploads(recent_asset_sizes("wahazzin/memecoin-trader"))
+            if msg:
+                out.append(("recorder_content", msg))
+        except Exception as e:
+            out.append(("recorder_content", f"Couldn't check recorder file sizes ({type(e).__name__})."))
     try:
         # 2026-12-22: funding.jsonl passed GitHub's 100 MB file limit and every save was refused for 16 days.
         # memebot/rotate.py now archives big logs; this check catches anything that still grows past 80 MB.

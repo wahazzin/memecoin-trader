@@ -1,0 +1,16 @@
+[Unit]
+Description=memecoin paper bot (PAPER ONLY)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=__USER__
+WorkingDirectory=/opt/memebot/code
+EnvironmentFile=/etc/memebot.env
+ExecStart=/opt/memebot/venv/bin/python -m memebot.bot --state /opt/memebot/state --minutes 1440
+Restart=always
+RestartSec=10
+Nice=5
+
+[Install]
+WantedBy=multi-user.target

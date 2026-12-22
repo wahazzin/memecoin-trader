@@ -1,0 +1,9 @@
+[Unit]
+Description=every 5 minutes: save memecoin paper state
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=5min
+
+[Install]
+WantedBy=timers.target

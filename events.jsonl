@@ -237287,3 +237287,37 @@
 {"ts": 1798453244.713884, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 71.4, "error": "ConnectionClosedError", "http": null}
 {"ts": 1798453251.436286, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 67.2, "error": "ConnectionClosedError", "http": null}
 {"ts": 1798453280.0876613, "type": "STOP"}
+{"ts": 1798453443.9558392, "type": "START", "open": {"m1_pass": 0, "m1_random": 0}}
+{"ts": 1798453457.4291973, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 13.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453461.9485633, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 18.0, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453473.5293686, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 14.1, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453481.5479987, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 17.6, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453490.7217069, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 15.2, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453504.8392906, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 21.3, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453514.9475727, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 22.2, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453517.1172745, "type": "SKIP", "arm": "m1_pass", "mint": "5DFsgZcJZKCLVt46QMJiWuwLBPV9En9SbWeTNfE4ivsM", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1798453542.036517, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 35.2, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453546.7748067, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 29.8, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453561.2537718, "type": "SKIP", "arm": "m1_pass", "mint": "zrbqc8dqzJnACaRWRyNRTHHdp8iqsL8x34EibE8pump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1798453567.5226405, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 23.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453576.0314999, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 27.3, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453581.8641138, "type": "SKIP", "arm": "m1_pass", "mint": "7tnaiZJSM1UtmTKy7BoTuEWSdkiPGMkTA2YEMs7Spump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1798453590.5233488, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 21.0, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453594.262618, "type": "SKIP", "arm": "m1_random", "mint": "9dJCQX4tetgjbyqCG8g3AvpmiinrNvajFN8WpgjTDD8T", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1798453598.495724, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 20.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453611.1611433, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 18.6, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453613.505807, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 13.0, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453630.6217794, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 17.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453631.520456, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 16.0, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453636.808813, "type": "SKIP", "arm": "m1_pass", "mint": "ELKWv9bEJk9bs2vLXU8QeXw4UEP6xJdRtDgJtFGYxSGS", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1798453658.7043822, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 26.1, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453663.9330163, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 30.4, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453674.8383148, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 14.1, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453684.8648, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 18.9, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453698.3511608, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 21.5, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453703.8943448, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 17.0, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453713.150386, "type": "SKIP", "arm": "m1_pass", "mint": "ETxa2d9tMyT6rreoEu7EWqCY4PsmybwMuJhUaCFSpump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1798453718.1495962, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 17.8, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453725.3430932, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 19.4, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798453732.4134703, "type": "SKIP", "arm": "m1_pass", "mint": "DKrbsm2ptty3sJoYF9i6BZryyggNcEyETtG9fMaipump", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1798453738.0648248, "type": "GAP", "source": "rpc", "stream": "amm", "conn_s": 17.9, "error": "ConnectionClosedError", "http": null}

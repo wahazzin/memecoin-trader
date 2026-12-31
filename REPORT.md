@@ -1,4 +1,4 @@
-# Paper bot check-in (2026-12-31 01:29 UTC)
+# Paper bot check-in (2026-12-31 01:35 UTC)
 
 > PAPER ONLY. Fills = live Jupiter quotes (worse of two, 2 s apart) + measured costs (COST_FACTORS.md).
 
@@ -11,7 +11,7 @@
 - Sells priced by the verified curve formula because Jupiter had no route: 1724
 - Delay sensitivity (sells only): SOL gained if sells had filled at the first quote instead of the worse one: m1_pass +3.840, m1_random +8.852
 - Circuit breakers fired: 142
-- Stream gaps logged: 162144
+- Stream gaps logged: 162205
 
 Equity now includes paper top-ups (BOT_SPEC B1); max drawdown is computed with top-ups removed.
 Expectancy = win rate × avg win + loss rate × avg loss, per closed trade, in SOL after all costs (rule 6).
@@ -28,7 +28,7 @@ The test is `m1_pass` vs `m1_random` (same entry moment, checks vs no checks). S
 - Sells priced by the verified curve formula because Jupiter had no route: 884
 - Delay sensitivity (sells only): SOL gained if sells had filled at the first quote instead of the worse one: m1_pass +0.954, m1_random +2.225
 - Circuit breakers fired: 46
-- Stream gaps logged: 58181
+- Stream gaps logged: 58241
 
 Equity now includes paper top-ups (BOT_SPEC B1); max drawdown is computed with top-ups removed.
 Expectancy = win rate × avg win + loss rate × avg loss, per closed trade, in SOL after all costs (rule 6).

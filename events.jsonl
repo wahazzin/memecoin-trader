@@ -280917,3 +280917,5 @@
 {"ts": 1798789279.7642362, "type": "SKIP", "arm": "m1_pass", "mint": "CPaq19BRXpu1frgwXLp26ochuCMo4Rm6awQUYAiRRCMs", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1798789283.466519, "type": "SKIP", "arm": "m1_pass", "mint": "7pn8tBzaxq2a5BzJd7SYV44w56mbJxgM6nLRzoW68qqL", "why": "max_open/cash/circuit_breaker"}
 {"ts": 1798789283.4665592, "type": "SKIP", "arm": "m1_random", "mint": "7pn8tBzaxq2a5BzJd7SYV44w56mbJxgM6nLRzoW68qqL", "why": "max_open/cash/circuit_breaker"}
+{"ts": 1798789305.7807078, "type": "GAP", "source": "rpc", "stream": "pump", "conn_s": 30.2, "error": "ConnectionClosedError", "http": null}
+{"ts": 1798789314.8961549, "type": "STOP"}
